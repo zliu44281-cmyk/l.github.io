@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人自我介绍</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            width: 100%;
+            max-width: 800px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            overflow: hidden;
+            padding: 40px;
+        }
+        .avatar-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+            margin-bottom: 30px;
+        }
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #e8f4f8;
+            transition: transform 0.3s ease;
+        }
+        .avatar:hover {
+            transform: scale(1.05);
+            border-color: #4299e1;
+        }
+        .info {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .name {
+            font-size: 2.2rem;
+            color: #2d3748;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        .title {
+            font-size: 1.2rem;
+            color: #4299e1;
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+        .intro {
+            font-size: 1rem;
+            color: #4a5568;
+            line-height: 1.8;
+            max-width: 700px;
+            margin: 0 auto;
+            text-align: left;
+        }
+        .tag-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+            margin-top: 30px;
+        }
+        .tag {
+            background: #f0f8fb;
+            color: #2d3748;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 768px) {
+            .card {
+                padding: 25px;
+            }
+            .avatar {
+                width: 100px;
+                height: 100px;
+            }
+            .name {
+                font-size: 1.8rem;
+            }
+            .intro {
+                font-size: 0.95rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <!-- 头像展示区 -->
+        <div class="avatar-container">
+            <img src="20251030163649Aicy.png" alt="个人头像1" class="avatar">
+            <img src="S51106-12225490_com.kuaishou.nebula(1).png" alt="个人头像2" class="avatar">
+            <img src="image_download_1762309856466.jpg" alt="个人头像3" class="avatar">
+            <img src="mmexport1762412163846.png" alt="个人头像4" class="avatar">
+        </div>
+
+        <!-- 个人信息区 -->
+        <div class="info">
+            <h1 class="name">玲小鱼</h1>
+            <p class="title">热爱生活的探索者 | 记录美好瞬间</p>
+        </div>
+
+        <!-- 自我介绍内容 -->
+        <div class="intro">
+            <p>大家好呀～ 我是玲小鱼！一个喜欢用镜头捕捉生活、用文字记录心情的普通人。</p>
+            <p>平时热衷于发现身边的小美好，不管是街角的咖啡店、山间的清风，还是和朋友的温馨相聚，都想好好珍藏。</p>
+            <p>喜欢尝试新鲜事物，探索未知领域，相信每一次经历都是成长的礼物。希望在这里能和志同道合的朋友相遇，分享彼此的故事与热爱～</p>
+        </div>
+
+        <!-- 兴趣标签 -->
+        <div class="tag-container">
+            <span class="tag">摄影爱好者</span>
+            <span class="tag">生活记录</span>
+            <span class="tag">旅行探索</span>
+            <span class="tag">美食探店</span>
+            <span class="tag">治愈系分享</span>
+        </div>
+    </div>
+</body>
+</html>
